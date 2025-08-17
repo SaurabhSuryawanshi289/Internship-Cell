@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSE Internship Recruitment Strategy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 500px;
+            max-height: 60vh;
+        }
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 600px;
+                max-height: 80vh;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <!-- Your name and specialization, now highlighted and placed on top -->
+            <p class="text-xl md:text-2xl font-bold text-[#F2C438] mb-4">Saurabh Suryawanshi: Financial Economics</p>
+            <h1 class="text-4xl md:text-5xl font-bold text-[#4A6D7C] mb-2">Strategic Internship Outreach</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">A targeted approach to connect leading firms with the exceptional talent from Madras School of Economics' M.A. programs, leveraging industry experience and personal contacts.</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="md:col-span-3 text-center">
+                <h2 class="text-3xl font-bold text-[#4A6D7C] mb-4">The MSE Value Proposition</h2>
+                <p class="text-md text-gray-600 max-w-3xl mx-auto mb-8">Our pitch to companies is built on three pillars that define the unique capabilities of MSE graduates.</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <div class="text-4xl mb-4 text-[#00A6A6]">💡</div>
+                <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Applied Knowledge</h3>
+                <p class="text-gray-600">Graduates possess a rare blend of deep economic theory and practical, hands-on programming skills in R and Python, making them ready for immediate impact.</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <div class="text-4xl mb-4 text-[#E26D5C]">🌐</div>
+                <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Holistic Skillset</h3>
+                <p class="text-gray-600">Students can perform complex data analysis while also understanding the crucial economic context, leading to more powerful business insights.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md text-center">
+                <div class="text-4xl mb-4 text-[#F2C438]">🎯</div>
+                <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Targeted Curriculum</h3>
+                <p class="text-gray-600">Specialized coursework in econometrics, risk management, and financial modeling directly prepares students for the specific challenges of their target roles.</p>
+            </div>
+        </main>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            
+            <div class="bg-white p-6 rounded-lg shadow-md w-full">
+                <h2 class="text-2xl font-bold text-center text-[#4A6D7C] mb-4">Target Industry Focus</h2>
+                <p class="text-center text-gray-600 mb-4">Our outreach is concentrated on three high-growth sectors where the analytical and quantitative skills of MSE graduates are in peak demand.</p>
+                <div class="chart-container" style="height: 300px; max-height: 40vh;">
+                    <canvas id="industryFocusChart"></canvas>
+                </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md w-full">
+                <h2 class="text-2xl font-bold text-center text-[#4A6D7C] mb-4">Our Engagement Process</h2>
+                <p class="text-center text-gray-600 mb-8">We will follow a structured process to build lasting and mutually beneficial partnerships with new recruiting companies.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="flex items-center flex-col md:flex-row">
+                        <div class="bg-[#00A6A6] text-white p-4 rounded-lg shadow-md text-center w-40">
+                            <h4 class="font-semibold">1. Strategic Pitch</h4>
+                            <p class="text-sm">Present value proposition.</p>
+                        </div>
+                        <div class="text-3xl text-[#4A6D7C] mx-4 font-light transform md:rotate-0 rotate-90">→</div>
+                    </div>
+                    <div class="flex items-center flex-col md:flex-row">
+                        <div class="bg-[#E26D5C] text-white p-4 rounded-lg shadow-md text-center w-40">
+                            <h4 class="font-semibold">2. Showcase Talent</h4>
+                            <p class="text-sm">Highlight curriculum & projects.</p>
+                        </div>
+                        <div class="text-3xl text-[#4A6D7C] mx-4 font-light transform md:rotate-0 rotate-90">→</div>
+                    </div>
+                    <div class="bg-[#6A8E7F] text-white p-4 rounded-lg shadow-md text-center w-40">
+                        <h4 class="font-semibold">3. Secure Partnership</h4>
+                        <p class="text-sm">Facilitate recruitment drive.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-white p-6 rounded-lg shadow-md mt-8">
+                <h2 class="text-3xl font-bold text-center text-[#4A6D7C] mb-4">Company & M.A. Program Alignment</h2>
+                <p class="text-center text-gray-600 mb-8 max-w-4xl mx-auto">This chart maps our target companies and their relevant internship roles to the specific M.A. programs at MSE that equip students with the necessary skills for success.</p>
+                <div class="chart-container">
+                    <canvas id="companyAlignmentChart"></canvas>
+                </div>
+            </div>
+
+            <!-- New Section Added -->
+            <div class="md:col-span-2 bg-white p-6 rounded-lg shadow-md mt-8">
+                <h2 class="text-3xl font-bold text-center text-[#4A6D7C] mb-4">Recruitment & Placement Strategy Pillars</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Targeted Outreach (Cold Emailing & Networking)</h3>
+                        <p class="text-gray-700">We can actively reach out to recruiters, HR professionals, and alumni working in reputed organizations through cold emailing and networking platforms like LinkedIn. Additionally, involving faculty members who have strong industry connections can help us establish initial contact. To strengthen this approach, we can also create a dedicated placement brochure highlighting our course curriculum, skill sets, and student achievements, which can be shared with potential recruiters.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Skill-Building Workshops & Pre-Placement Training</h3>
+                        <p class="text-gray-700">Organizing workshops tailored to specific industries and job roles will help bridge the gap between academic learning and industry expectations. These may include sessions on data analytics, financial modeling, communication skills, or case-study problem solving. Such role-specific training not only enhances students’ capabilities but also builds recruiters’ confidence in hiring from our campus.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Industry–Institute Interaction</h3>
+                        <p class="text-gray-700">Hosting seminars, guest lectures, and panel discussions with industry experts will ensure that students remain updated with the latest industry trends. Regularly sharing these events and insights on professional platforms such as LinkedIn will increase our institute’s visibility, thereby attracting recruiters’ attention and building a positive brand image.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Efficient Management of Campus Drives</h3>
+                        <p class="text-gray-700">Professional management of visiting companies is crucial. Ensuring smooth logistics, timely coordination, and courteous interaction with recruiters leaves a lasting impression. Providing well-prepared interview panels, organized documentation, and hospitality in line with corporate standards will make recruiters feel valued. This enhances the likelihood of them returning year after year and recommending our institute to peers in the industry.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Professional Grooming & Student Preparedness</h3>
+                        <p class="text-gray-700">A well-groomed and professional student body reflects positively on the institute. Training students in business etiquette, resume writing, interview skills, and corporate communication ensures they meet industry expectations. Establishing mock interview sessions, group discussions, and dress code guidelines will further polish their overall personality. A strong emphasis on discipline, punctuality, and teamwork will position our students as industry-ready professionals.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-2 bg-white p-6 rounded-lg shadow-md mt-8">
+                <h2 class="text-3xl font-bold text-center text-[#4A6D7C] mb-4">Detailed Company & Role Descriptions</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">JPMorgan Chase & Co. (JPMC)</h3>
+                        <p class="text-gray-700">As a global leader in finance, JPMC offers roles like Risk Analyst and Quantitative Analyst that directly require the advanced statistical and econometric skills taught in our M.A. in Applied Quantitative Finance.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">HSBC</h3>
+                        <p class="text-gray-700">We will target HSBC for Business Analyst and Data Science roles. Our M.A. in Financial Economics students, with their strong foundation in financial markets and data analytics, are exceptionally well-suited for these positions.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">American Express (AMEX)</h3>
+                        <p class="text-gray-700">AMEX is at the forefront of leveraging data for customer insights and risk management. Their needs for Business Analyst and Data Science professionals are an excellent match for our M.A. in Financial Economics students, who are trained to analyze large datasets and inform strategic decisions.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">Deloitte</h3>
+                        <p class="text-gray-700">We will target Deloitte's Actuarial, Rewards & Analytics practice. The firm's need for Actuarial Analysts and Risk Consultants is a perfect match for our M.A. students with a focus on Actuarial Economics.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">McKinsey & Company</h3>
+                        <p class="text-gray-700">As a premier management consulting firm, McKinsey's need for Business Analysts and Economic Consultants aligns with the problem-solving and macroeconomic skills of our General Economics students.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">The Energy and Resources Institute (TERI)</h3>
+                        <p class="text-gray-700">For Environmental Economics students, we will target TERI for roles like Research Analyst and Policy Analyst, where their expertise in sustainability and economic impact is highly valued.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">KPMG</h3>
+                        <p class="text-gray-700">The firm's advisory services include a strong focus on Climate Risk and ESG. Their need for Sustainability Consultants and ESG Analysts is a perfect fit for our Environmental Economics students who can assess the economic impacts of climate change and policy.</p>
+                    </div>
+                    <div class="p-4 rounded-lg bg-gray-50 shadow-sm border border-gray-200">
+                        <h3 class="text-xl font-semibold text-[#4A6D7C] mb-2">EY</h3>
+                        <p class="text-gray-700">EY's Climate Change and Sustainability Services (CCaSS) practice requires professionals with strong analytical skills. We will approach them for roles like Climate Change Consultant and ESG Consultant, which align with our students' ability to evaluate environmental regulations and sustainable business strategies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-2 bg-[#4A6D7C] text-white p-8 rounded-lg shadow-md mt-12">
+                <div class="flex flex-col md:flex-row items-center md:items-start justify-between">
+                    <h2 class="text-3xl font-bold text-[#F2C438] mb-4 md:mb-0">✨ Career Strategy Assistant ✨</h2>
+                    <p class="text-lg text-white">Ask for advice on cover letters, interviews, or professional networking.</p>
+                </div>
+                <div class="mt-6 flex flex-col items-center">
+                    <textarea id="promptInput" rows="4" class="w-full max-w-3xl p-4 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-[#E26D5C]" placeholder="e.g., Draft a cover letter for a data analyst internship at JPMorgan Chase..."></textarea>
+                    <button id="generateBtn" class="mt-4 px-8 py-3 bg-[#E26D5C] text-white font-semibold rounded-lg shadow-lg hover:bg-[#F2C438] transition-colors duration-200">Generate Advice</button>
+                    <div id="loadingIndicator" class="mt-4 text-white hidden">Generating...</div>
+                </div>
+                <div id="geminiOutput" class="mt-8 p-6 bg-white rounded-lg shadow-inner text-gray-800 leading-relaxed overflow-auto max-h-[500px]">
+                    <p class="text-gray-500">Your generated advice will appear here.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function wrapLabel(str, maxWidth) {
+            if (str.length <= maxWidth) {
+                return str;
+            }
+            const words = str.split(' ');
+            let lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines.filter(line => line.length > 0);
+        }
+
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+        
+        const industryData = {
+            labels: ['Financial Services', 'Consulting', 'Sustainability'],
+            datasets: [{
+                label: 'Industry Focus',
+                data: [4, 2, 2],
+                backgroundColor: ['#00A6A6', '#E26D5C', '#6A8E7F'],
+                borderColor: '#ffffff',
+                borderWidth: 2
+            }]
+        };
+
+        const industryCtx = document.getElementById('industryFocusChart').getContext('2d');
+        new Chart(industryCtx, {
+            type: 'doughnut',
+            data: industryData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const companyAlignmentData = {
+            labels: [
+                wrapLabel('JPMC: Risk & Quantitative Analyst (M.A. Applied Quantitative Finance)', 35),
+                wrapLabel('HSBC: Business Analyst & Data Science (M.A. Financial Economics)', 35),
+                wrapLabel('AMEX: Business Analyst & Data Science (M.A. Financial Economics)', 35),
+                wrapLabel('Deloitte: Actuarial Analyst & Risk Consultant (M.A. Actuarial Economics)', 35),
+                wrapLabel('McKinsey: Business & Economic Consultant (M.A. General Economics)', 35),
+                wrapLabel('KPMG: Sustainability & ESG Analyst (M.A. Environmental Economics)', 35),
+                wrapLabel('EY: Climate Change & ESG Consultant (M.A. Environmental Economics)', 35),
+                wrapLabel('TERI: Research & Policy Analyst (M.A. Environmental Economics)', 35)
+            ],
+            datasets: [{
+                label: 'Strong Alignment',
+                data: [10, 10, 10, 10, 10, 10, 10, 10],
+                backgroundColor: [
+                    '#00A6A6', '#00A6A6', '#00A6A6', 
+                    '#E26D5C', '#E26D5C',
+                    '#6A8E7F', '#6A8E7F', '#6A8E7F'
+                ],
+                borderColor: '#ffffff',
+                borderWidth: 1,
+                barThickness: 'flex',
+            }]
+        };
+
+        const companyCtx = document.getElementById('companyAlignmentChart').getContext('2d');
+        new Chart(companyCtx, {
+            type: 'bar',
+            data: companyAlignmentData,
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        display: false,
+                        grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        ticks: {
+                            font: {
+                                size: 12
+                            }
+                        },
+                        grid: {
+                            display: false
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        enabled: false
+                    }
+                }
+            }
+        });
+
+        const generateBtn = document.getElementById('generateBtn');
+        const promptInput = document.getElementById('promptInput');
+        const geminiOutput = document.getElementById('geminiOutput');
+        const loadingIndicator = document.getElementById('loadingIndicator');
+
+        generateBtn.addEventListener('click', async () => {
+            const prompt = promptInput.value;
+            if (!prompt) {
+                geminiOutput.innerHTML = '<p class="text-red-500">Please enter a prompt to generate advice.</p>';
+                return;
+            }
+
+            loadingIndicator.classList.remove('hidden');
+            geminiOutput.innerHTML = '';
+            generateBtn.disabled = true;
+            generateBtn.textContent = 'Generating...';
+
+            try {
+                const chatHistory = [];
+                chatHistory.push({ role: "user", parts: [{ text: prompt }] });
+                const payload = { contents: chatHistory };
+                const apiKey = "" 
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API call failed with status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                if (result.candidates && result.candidates.length > 0 &&
+                    result.candidates[0].content && result.candidates[0].content.parts &&
+                    result.candidates[0].content.parts.length > 0) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    const formattedText = text.replace(/\n/g, '<br>');
+                    geminiOutput.innerHTML = formattedText;
+                } else {
+                    geminiOutput.innerHTML = '<p class="text-red-500">Could not generate content. Please try again.</p>';
+                }
+            } catch (error) {
+                console.error('Error generating content:', error);
+                geminiOutput.innerHTML = `<p class="text-red-500">An error occurred: ${error.message}.</p>`;
+            } finally {
+                loadingIndicator.classList.add('hidden');
+                generateBtn.disabled = false;
+                generateBtn.textContent = 'Generate Advice';
+            }
+        });
+    </script>
+</body>
+</html>
